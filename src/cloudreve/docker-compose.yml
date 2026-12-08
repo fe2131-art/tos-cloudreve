@@ -1,0 +1,74 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Cloudreve image, latest stable release
+    # 4.19.1 (image tag 4.19.1; self-hosted file
+    # management / private cloud with multi-user
+    # accounts, share links and WebDAV, GPL-3.0,
+    # port 5212). This is the upstream project's own
+    # "cloudreve/cloudreve" image on Docker Hub,
+    # published for amd64 and arm64. The free
+    # community edition is packaged; no Pro license
+    # is included. The first download is large
+    # (about 572 MB compressed on amd64, 554 MB on
+    # arm64) because the image bundles LibreOffice,
+    # ffmpeg and other preview tools.
+    image: cloudreve/cloudreve:4.19.1
+    container_name: __APP_ID__
+    hostname: cloudreve
+    restart: unless-stopped
+    volumes:
+      # Everything lives under /cloudreve/data, the
+      # image's own declared VOLUME: the embedded
+      # SQLite database, the generated conf.ini
+      # (including its random session secret) and, by
+      # default, the uploaded files. Mounting the TOS
+      # data folder there keeps all of it in that
+      # single folder; back it up with the rest of
+      # the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/cloudreve/data
+    # Web interface (Cloudreve listens on port 5212
+    # inside the container). The image also exposes
+    # 443 (unused without TLS certificates) and
+    # 6888 tcp/udp for the bundled aria2 remote
+    # downloader; neither is published, so aria2
+    # peer connectivity is limited to outbound
+    # connections. The .lang discloses this.
+    ports:
+      - "18142:5212"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image runs as root as
+    # upstream ships it (no User in the image config).
+    # No command: override — the image's own
+    # entrypoint starts the bundled aria2 helper and
+    # then Cloudreve itself. No external database is
+    # needed: the embedded SQLite database is used by
+    # default.
+    #
+    # Authentication: no account and no default or
+    # fixed password is packaged. Upstream makes the
+    # first registered account the administrator, so
+    # the owner must register immediately after
+    # installing, before anyone else can. TOS serves
+    # the app over plain HTTP, so credentials and
+    # files travel unencrypted on the LAN. The .lang
+    # says to register first, use it only on a
+    # trusted LAN and never expose it to the
+    # internet, in all 26 languages.
+    healthcheck:
+      # The image ships no HEALTHCHECK; busybox wget
+      # is in the alpine base. Probe the web root on
+      # loopback with proxy variables unset so they
+      # cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget --no-verbose --tries=1 --spider http://127.0.0.1:5212/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+x-app-meta:
+  web:
+    port: 18142
+    protocol: http

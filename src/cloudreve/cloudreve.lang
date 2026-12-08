@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Cloudreve TOS 7 Docker application.
+# File name MUST be: cloudreve.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve 是为 TerraMaster NAS 打造的自托管文件管理与私有云系统：通过多个用户账户上传、整理、预览和分享您的文件。基于官方 Cloudreve 容器镜像打包（GPL-3.0，免费社区版；不包含 Pro 许可证），单个容器加内嵌 SQLite 数据库即是完整安装，无需外部数据库；文件、数据库和配置保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。首次下载体积较大（约 570 MB）。本包不预置账户或默认密码：第一个注册的账户将成为管理员，因此请在安装后立即注册，抢在其他人之前。它通过普通 HTTP 提供服务，凭据和文件以未加密方式传输；请仅在可信局域网中使用，切勿暴露到互联网。内置 aria2 远程下载器的对等端口未开放，其对等连接能力受限。"
+
+[zh-hk]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve 是為 TerraMaster NAS 打造的自架檔案管理與私有雲系統：透過多個使用者帳戶上傳、整理、預覽和分享您的檔案。基於官方 Cloudreve 容器映像打包（GPL-3.0，免費社群版；不包含 Pro 授權），單個容器加內嵌 SQLite 資料庫即是完整安裝，無需外部資料庫；檔案、資料庫和設定保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。首次下載體積較大（約 570 MB）。本包不預置帳戶或預設密碼：第一個註冊的帳戶將成為管理員，因此請在安裝後立即註冊，搶在其他人之前。它透過普通 HTTP 提供服務，憑證和檔案以未加密方式傳輸；請僅在可信區域網路中使用，切勿暴露到網際網路。內置 aria2 遠端下載器的對等連接埠未開放，其對等連接能力受限。"
+
+[en-us]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve is a self-hosted file management and private cloud system for your TerraMaster NAS: upload, organize, preview and share your files with multiple user accounts. Packaged from the official Cloudreve container image (GPL-3.0, free community edition; no Pro license is included), a single container with an embedded SQLite database is a complete installation with no external database needed; files, database and configuration are stored in the TOS data folder, so back it up with the rest of your NAS data. The first download is large (about 570 MB). No account or default password is packaged: the first account you register becomes the administrator, so register immediately after installing, before anyone else. It serves plain HTTP, so credentials and files travel unencrypted; use it only on a trusted LAN and never expose it to the internet. The bundled aria2 remote downloader's peer port is not published, so its peer connectivity is limited."
+
+[ko-kr]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve는 TerraMaster NAS를 위한 셀프 호스팅 파일 관리 및 프라이빗 클라우드 시스템입니다. 여러 사용자 계정으로 파일을 업로드, 정리, 미리보기, 공유할 수 있습니다. 공식 Cloudreve 컨테이너 이미지(GPL-3.0, 무료 커뮤니티 에디션, Pro 라이선스 미포함)로 패키징되었으며, 내장 SQLite 데이터베이스를 갖춘 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 파일, 데이터베이스, 설정은 TOS 데이터 폴더에 저장되므로 NAS의 나머지 데이터와 함께 백업하세요. 첫 다운로드 용량이 큽니다(약 570MB). 계정이나 기본 비밀번호가 포함되어 있지 않습니다. 처음 등록한 계정이 관리자가 되므로 설치 직후 다른 사람보다 먼저 등록하세요. 일반 HTTP로 제공되어 자격 증명과 파일이 암호화되지 않은 채 전송됩니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 내장 aria2 원격 다운로더의 피어 포트는 공개되지 않아 피어 연결이 제한됩니다."
+
+[ja-jp]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve は TerraMaster NAS 向けのセルフホスト型ファイル管理・プライベートクラウドシステムです。複数ユーザーアカウントでファイルのアップロード、整理、プレビュー、共有ができます。公式 Cloudreve コンテナイメージ（GPL-3.0、無料コミュニティ版。Pro ライセンスは含まれません）を基にパッケージ化し、内蔵 SQLite データベース付きの単一コンテナで完結して外部データベースは不要です。ファイル、データベース、設定は TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。初回ダウンロードは大きめです（約570MB）。アカウントや既定パスワードは同梱されていません。最初に登録したアカウントが管理者になるため、インストール直後に他の誰よりも先に登録してください。平文 HTTP のため認証情報とファイルは暗号化されずに流れます。信頼できる LAN でのみ使い、インターネットに公開しないでください。同梱の aria2 リモートダウンローダのピアポートは公開されていないため、ピア接続は制限されます。"
+
+[de-de]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve ist ein selbst gehostetes Dateiverwaltungs- und Private-Cloud-System für Ihr TerraMaster NAS: Laden Sie Ihre Dateien mit mehreren Benutzerkonten hoch, organisieren, betrachten und teilen Sie sie. Paketiert aus dem offiziellen Cloudreve-Container-Image (GPL-3.0, kostenlose Community-Edition; keine Pro-Lizenz enthalten); ein einzelner Container mit eingebetteter SQLite-Datenbank ist eine vollständige Installation ohne externe Datenbank. Dateien, Datenbank und Konfiguration liegen im TOS-Datenordner — sichern Sie ihn mit den übrigen NAS-Daten. Der erste Download ist groß (etwa 570 MB). Es ist kein Konto und kein Standardpasswort enthalten: Das erste registrierte Konto wird Administrator, registrieren Sie sich daher sofort nach der Installation, vor allen anderen. Die App nutzt reines HTTP, Zugangsdaten und Dateien werden unverschlüsselt übertragen; betreiben Sie sie nur in einem vertrauenswürdigen LAN und geben Sie sie nie ins Internet frei. Der Peer-Port des mitgelieferten aria2-Remote-Downloaders ist nicht veröffentlicht, seine Peer-Konnektivität ist daher eingeschränkt."
+
+[fr-fr]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve est un système auto-hébergé de gestion de fichiers et de cloud privé pour votre NAS TerraMaster : téléversez, organisez, prévisualisez et partagez vos fichiers avec plusieurs comptes utilisateurs. Empaqueté à partir de l'image de conteneur officielle Cloudreve (GPL-3.0, édition communautaire gratuite ; aucune licence Pro incluse), un seul conteneur avec base de données SQLite intégrée constitue une installation complète sans base de données externe ; fichiers, base de données et configuration sont stockés dans le dossier de données TOS, sauvegardez-le donc avec le reste des données du NAS. Le premier téléchargement est volumineux (environ 570 Mo). Aucun compte ni mot de passe par défaut n'est inclus : le premier compte enregistré devient administrateur, enregistrez-vous donc immédiatement après l'installation, avant toute autre personne. Il fonctionne en HTTP simple, identifiants et fichiers circulent donc sans chiffrement ; utilisez-le uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Le port pair du téléchargeur distant aria2 intégré n'est pas publié, sa connectivité entre pairs est donc limitée."
+
+[it-it]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve è un sistema self-hosted di gestione file e cloud privato per il tuo NAS TerraMaster: carica, organizza, visualizza in anteprima e condividi i tuoi file con più account utente. Pacchettizzato dall'immagine container ufficiale Cloudreve (GPL-3.0, edizione community gratuita; nessuna licenza Pro inclusa), un singolo container con database SQLite integrato è un'installazione completa senza database esterno; file, database e configurazione sono salvati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. Il primo download è grande (circa 570 MB). Non sono inclusi account né password predefinite: il primo account registrato diventa amministratore, quindi registrati subito dopo l'installazione, prima di chiunque altro. Funziona in HTTP semplice, quindi credenziali e file viaggiano senza crittografia; usalo solo su una LAN fidata e non esporlo mai a internet. La porta peer del downloader remoto aria2 integrato non è pubblicata, quindi la sua connettività peer è limitata."
+
+[es-es]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve es un sistema autoalojado de gestión de archivos y nube privada para tu NAS TerraMaster: sube, organiza, previsualiza y comparte tus archivos con varias cuentas de usuario. Empaquetado desde la imagen de contenedor oficial de Cloudreve (GPL-3.0, edición comunitaria gratuita; no incluye licencia Pro), un solo contenedor con base de datos SQLite integrada es una instalación completa sin base de datos externa; los archivos, la base de datos y la configuración se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de datos del NAS. La primera descarga es grande (unos 570 MB). No se incluye ninguna cuenta ni contraseña predeterminada: la primera cuenta que se registre se convierte en administradora, así que regístrate inmediatamente después de instalar, antes que nadie. Funciona con HTTP simple, por lo que las credenciales y los archivos viajan sin cifrar; úsalo solo en una LAN de confianza y nunca lo expongas a internet. El puerto de pares del descargador remoto aria2 integrado no está publicado, por lo que su conectividad entre pares es limitada."
+
+[hu-hu]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "A Cloudreve saját üzemeltetésű fájlkezelő és privát felhőrendszer a TerraMaster NAS-hoz: töltse fel, rendezze, tekintse meg és ossza meg fájljait több felhasználói fiókkal. A hivatalos Cloudreve konténerképből csomagolva (GPL-3.0, ingyenes közösségi kiadás; Pro licencet nem tartalmaz), egyetlen konténer beágyazott SQLite adatbázissal teljes telepítés külső adatbázis nélkül; a fájlok, az adatbázis és a konfiguráció a TOS adatmappában tárolódnak, ezért készítsen róla biztonsági másolatot a NAS többi adatával együtt. Az első letöltés nagy (kb. 570 MB). Fiók és alapértelmezett jelszó nincs mellékelve: az elsőként regisztrált fiók lesz a rendszergazda, ezért telepítés után azonnal regisztráljon, mindenki más előtt. Sima HTTP-t használ, így a hitelesítő adatok és fájlok titkosítatlanul utaznak; csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. A mellékelt aria2 távoli letöltő peer portja nincs közzétéve, ezért peer kapcsolódása korlátozott."
+
+[pl-pl]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve to samodzielnie hostowany system zarządzania plikami i prywatnej chmury dla Twojego NAS TerraMaster: przesyłaj, porządkuj, podglądaj i udostępniaj pliki przy użyciu wielu kont użytkowników. Opakowany z oficjalnego obrazu kontenera Cloudreve (GPL-3.0, darmowa edycja społecznościowa; bez licencji Pro), pojedynczy kontener z wbudowaną bazą SQLite to kompletna instalacja bez zewnętrznej bazy danych; pliki, baza danych i konfiguracja są przechowywane w folderze danych TOS, więc twórz jego kopię zapasową wraz z resztą danych NAS. Pierwsze pobranie jest duże (około 570 MB). Nie dołączono żadnego konta ani domyślnego hasła: pierwsze zarejestrowane konto staje się administratorem, więc zarejestruj się natychmiast po instalacji, przed wszystkimi innymi. Działa przez zwykły HTTP, więc dane logowania i pliki są przesyłane bez szyfrowania; używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Port peer dołączonego zdalnego pobierania aria2 nie jest opublikowany, więc jego łączność peer jest ograniczona."
+
+[tr-tr]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve, TerraMaster NAS'ınız için kendi barındırdığınız bir dosya yönetimi ve özel bulut sistemidir: birden çok kullanıcı hesabıyla dosyalarınızı yükleyin, düzenleyin, önizleyin ve paylaşın. Resmi Cloudreve konteyner imajından paketlenmiştir (GPL-3.0, ücretsiz topluluk sürümü; Pro lisansı dahil değildir); gömülü SQLite veritabanına sahip tek konteyner, harici veritabanı gerektirmeyen eksiksiz bir kurulumdur; dosyalar, veritabanı ve yapılandırma TOS veri klasöründe saklanır, bu yüzden NAS verilerinin geri kalanıyla birlikte yedekleyin. İlk indirme büyüktür (yaklaşık 570 MB). Hiçbir hesap veya varsayılan parola paketlenmemiştir: ilk kaydolan hesap yönetici olur, bu yüzden kurulumdan hemen sonra herkesten önce kaydolun. Düz HTTP kullanır, kimlik bilgileri ve dosyalar şifrelenmeden iletilir; yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. Dahili aria2 uzak indiricisinin eş bağlantı noktası yayınlanmadığından eş bağlantısı sınırlıdır."
+
+[ru-ru]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve — это самостоятельно размещаемая система управления файлами и частного облака для вашего NAS TerraMaster: загружайте, организуйте, просматривайте и делитесь файлами с несколькими учётными записями пользователей. Упаковано из официального контейнерного образа Cloudreve (GPL-3.0, бесплатная общественная редакция; лицензия Pro не включена), один контейнер со встроенной базой данных SQLite — это полная установка без внешней базы данных; файлы, база данных и конфигурация хранятся в папке данных TOS, поэтому делайте её резервную копию вместе с остальными данными NAS. Первая загрузка большая (около 570 МБ). Учётная запись и пароль по умолчанию не включены: первая зарегистрированная учётная запись становится администратором, поэтому зарегистрируйтесь сразу после установки, раньше всех остальных. Работает по обычному HTTP, поэтому учётные данные и файлы передаются без шифрования; используйте только в доверенной локальной сети и никогда не открывайте доступ из интернета. Пиринговый порт встроенного удалённого загрузчика aria2 не опубликован, поэтому его пиринговая связность ограничена."
+
+[pt-pt]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "O Cloudreve é um sistema autoalojado de gestão de ficheiros e nuvem privada para o seu NAS TerraMaster: carregue, organize, pré-visualize e partilhe os seus ficheiros com várias contas de utilizador. Empacotado a partir da imagem de contentor oficial do Cloudreve (GPL-3.0, edição comunitária gratuita; sem licença Pro incluída), um único contentor com base de dados SQLite incorporada é uma instalação completa sem base de dados externa; ficheiros, base de dados e configuração são guardados na pasta de dados do TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. A primeira transferência é grande (cerca de 570 MB). Nenhuma conta ou palavra-passe predefinida está incluída: a primeira conta registada torna-se administradora, por isso registe-se imediatamente após a instalação, antes de qualquer outra pessoa. Funciona em HTTP simples, pelo que credenciais e ficheiros viajam sem encriptação; use-o apenas numa LAN de confiança e nunca o exponha à internet. A porta de pares do descarregador remoto aria2 incorporado não está publicada, pelo que a sua conectividade entre pares é limitada."
+
+[cs-cz]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve je samostatně hostovaný systém správy souborů a soukromého cloudu pro váš NAS TerraMaster: nahrávejte, organizujte, prohlížejte a sdílejte své soubory s více uživatelskými účty. Zabalený z oficiálního kontejnerového obrazu Cloudreve (GPL-3.0, bezplatná komunitní edice; licence Pro není součástí), jediný kontejner s vestavěnou databází SQLite je kompletní instalace bez externí databáze; soubory, databáze a konfigurace jsou uloženy ve složce dat TOS, zálohujte ji tedy se zbytkem dat NAS. První stažení je velké (asi 570 MB). Žádný účet ani výchozí heslo nejsou součástí: první registrovaný účet se stává správcem, proto se zaregistrujte ihned po instalaci, před všemi ostatními. Běží přes prosté HTTP, přihlašovací údaje a soubory se tedy přenášejí nešifrovaně; používejte jej pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. Peer port přibaleného vzdáleného stahovače aria2 není zveřejněn, jeho peer konektivita je tedy omezená."
+
+[da-dk]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve er et selvhostet filhåndterings- og privat cloudsystem til din TerraMaster NAS: upload, organiser, forhåndsvis og del dine filer med flere brugerkonti. Pakket fra det officielle Cloudreve-containerimage (GPL-3.0, gratis community-udgave; ingen Pro-licens inkluderet), en enkelt container med indbygget SQLite-database er en komplet installation uden ekstern database; filer, database og konfiguration gemmes i TOS-data-mappen, så sikkerhedskopiér den sammen med resten af NAS-dataene. Den første download er stor (ca. 570 MB). Ingen konto eller standardadgangskode er inkluderet: den første registrerede konto bliver administrator, så registrer dig straks efter installationen, før alle andre. Den bruger almindelig HTTP, så legitimationsoplysninger og filer sendes ukrypteret; brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Den medfølgende aria2-fjerndownloaders peer-port er ikke offentliggjort, så dens peer-forbindelse er begrænset."
+
+[nl-nl]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve is een zelfgehost bestandsbeheer- en privécloudsysteem voor uw TerraMaster NAS: upload, organiseer, bekijk en deel uw bestanden met meerdere gebruikersaccounts. Verpakt vanuit de officiële Cloudreve-containerimage (GPL-3.0, gratis community-editie; geen Pro-licentie inbegrepen), één container met ingebouwde SQLite-database is een complete installatie zonder externe database; bestanden, database en configuratie staan in de TOS-datamap, maak er dus een back-up van samen met de rest van de NAS-gegevens. De eerste download is groot (ongeveer 570 MB). Er is geen account of standaardwachtwoord inbegrepen: het eerste geregistreerde account wordt beheerder, registreer u dus direct na installatie, vóór iedereen. Het gebruikt gewoon HTTP, inloggegevens en bestanden gaan onversleuteld over het netwerk; gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. De peer-poort van de meegeleverde aria2-downloader op afstand is niet gepubliceerd, de peer-connectiviteit is dus beperkt."
+
+[nb-no]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve er et selvhostet filbehandling- og privat skysystem for TerraMaster NAS-en din: last opp, organiser, forhåndsvis og del filene dine med flere brukerkontoer. Pakket fra det offisielle Cloudreve-containerbildet (GPL-3.0, gratis fellesskapsutgave; ingen Pro-lisens inkludert), én container med innebygd SQLite-database er en komplett installasjon uten ekstern database; filer, database og konfigurasjon lagres i TOS-datamappen, så sikkerhetskopier den sammen med resten av NAS-dataene. Den første nedlastingen er stor (ca. 570 MB). Ingen konto eller standardpassord er inkludert: den første registrerte kontoen blir administrator, så registrer deg umiddelbart etter installasjon, før alle andre. Den bruker vanlig HTTP, så legitimasjon og filer sendes ukryptert; bruk den bare på et pålitelig LAN og aldri eksponer den for internett. Peer-porten til den medfølgende aria2-fjernnedlasteren er ikke publisert, så peer-tilkoblingen er begrenset."
+
+[sv-se]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve är ett självhostat filhanterings- och privat molnsystem för din TerraMaster NAS: ladda upp, organisera, förhandsgranska och dela dina filer med flera användarkonton. Paketerat från den officiella Cloudreve-containeravbilden (GPL-3.0, gratis community-utgåva; ingen Pro-licens ingår), en enda container med inbäddad SQLite-databas är en komplett installation utan extern databas; filer, databas och konfiguration lagras i TOS-datamappen, säkerhetskopiera den med resten av NAS-data. Den första nedladdningen är stor (cirka 570 MB). Inget konto eller standardlösenord ingår: det första registrerade kontot blir administratör, så registrera dig direkt efter installationen, före alla andra. Den använder vanlig HTTP, så inloggningsuppgifter och filer skickas okrypterat; använd den bara på ett betrott LAN och exponera den aldrig mot internet. Peer-porten för den medföljande aria2-fjärrnedladdaren är inte publicerad, så dess peer-anslutning är begränsad."
+
+[el-gr]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Το Cloudreve είναι ένα αυτοφιλοξενούμενο σύστημα διαχείρισης αρχείων και ιδιωτικού cloud για το TerraMaster NAS σας: ανεβάστε, οργανώστε, προεπισκοπήστε και μοιραστείτε τα αρχεία σας με πολλούς λογαριασμούς χρηστών. Συσκευασμένο από την επίσημη εικόνα container του Cloudreve (GPL-3.0, δωρεάν έκδοση κοινότητας· δεν περιλαμβάνεται άδεια Pro), ένα μόνο container με ενσωματωμένη βάση SQLite είναι πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων· αρχεία, βάση δεδομένων και ρυθμίσεις αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Η πρώτη λήψη είναι μεγάλη (περίπου 570 MB). Δεν περιλαμβάνεται λογαριασμός ή προεπιλεγμένος κωδικός: ο πρώτος λογαριασμός που θα εγγραφεί γίνεται διαχειριστής, οπότε εγγραφείτε αμέσως μετά την εγκατάσταση, πριν από οποιονδήποτε άλλον. Χρησιμοποιεί απλό HTTP, οπότε διαπιστευτήρια και αρχεία ταξιδεύουν χωρίς κρυπτογράφηση· χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Η θύρα peer του ενσωματωμένου απομακρυσμένου λήπτη aria2 δεν δημοσιεύεται, οπότε η συνδεσιμότητα peer είναι περιορισμένη."
+
+[ro-ro]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve este un sistem autogăzduit de gestionare a fișierelor și cloud privat pentru NAS-ul dvs. TerraMaster: încărcați, organizați, previzualizați și partajați fișierele cu mai multe conturi de utilizator. Ambalat din imaginea oficială de container Cloudreve (GPL-3.0, ediție comunitară gratuită; fără licență Pro inclusă), un singur container cu bază de date SQLite încorporată este o instalare completă fără bază de date externă; fișierele, baza de date și configurația sunt stocate în folderul de date TOS, faceți-i copie de rezervă împreună cu restul datelor NAS. Prima descărcare este mare (aproximativ 570 MB). Niciun cont sau parolă implicită nu este inclus: primul cont înregistrat devine administrator, așa că înregistrați-vă imediat după instalare, înaintea oricui altcuiva. Folosește HTTP simplu, deci acreditările și fișierele circulă necriptate; folosiți-l doar într-un LAN de încredere și nu îl expuneți niciodată la internet. Portul peer al descărcătorului la distanță aria2 inclus nu este publicat, deci conectivitatea sa peer este limitată."
+
+[th-th]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve คือระบบจัดการไฟล์และคลาวด์ส่วนตัวแบบโฮสต์เองสำหรับ NAS TerraMaster ของคุณ: อัปโหลด จัดระเบียบ ดูตัวอย่าง และแชร์ไฟล์ของคุณด้วยบัญชีผู้ใช้หลายบัญชี บรรจุจากอิมเมจคอนเทนเนอร์ Cloudreve อย่างเป็นทางการ (GPL-3.0 รุ่นชุมชนฟรี ไม่รวมใบอนุญาต Pro) คอนเทนเนอร์เดียวพร้อมฐานข้อมูล SQLite ในตัวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก ไฟล์ ฐานข้อมูล และการตั้งค่าจะถูกเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ การดาวน์โหลดครั้งแรกมีขนาดใหญ่ (ประมาณ 570 MB) ไม่มีบัญชีหรือรหัสผ่านเริ่มต้นรวมอยู่: บัญชีแรกที่ลงทะเบียนจะกลายเป็นผู้ดูแลระบบ ดังนั้นโปรดลงทะเบียนทันทีหลังติดตั้ง ก่อนผู้อื่น ใช้ HTTP ธรรมดา ข้อมูลประจำตัวและไฟล์จึงเดินทางโดยไม่เข้ารหัส ใช้เฉพาะบน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ต พอร์ตเพียร์ของตัวดาวน์โหลดระยะไกล aria2 ที่รวมมาไม่ได้เผยแพร่ การเชื่อมต่อเพียร์จึงมีจำกัด"
+
+[vi-vn]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve là hệ thống quản lý tệp và đám mây riêng tự lưu trữ cho NAS TerraMaster của bạn: tải lên, sắp xếp, xem trước và chia sẻ tệp với nhiều tài khoản người dùng. Được đóng gói từ image container Cloudreve chính thức (GPL-3.0, bản cộng đồng miễn phí; không bao gồm giấy phép Pro), một container duy nhất với cơ sở dữ liệu SQLite nhúng là bản cài đặt hoàn chỉnh không cần cơ sở dữ liệu bên ngoài; tệp, cơ sở dữ liệu và cấu hình được lưu trong thư mục dữ liệu TOS, hãy sao lưu cùng phần còn lại của dữ liệu NAS. Lần tải đầu tiên khá lớn (khoảng 570 MB). Không có tài khoản hay mật khẩu mặc định nào được đóng gói: tài khoản đăng ký đầu tiên sẽ trở thành quản trị viên, vì vậy hãy đăng ký ngay sau khi cài đặt, trước bất kỳ ai khác. Nó dùng HTTP thường, thông tin đăng nhập và tệp truyền đi không mã hóa; chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi bày ra internet. Cổng peer của trình tải từ xa aria2 đi kèm không được công bố, nên kết nối peer của nó bị giới hạn."
+
+[id-id]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve adalah sistem manajemen file dan cloud pribadi yang di-host sendiri untuk NAS TerraMaster Anda: unggah, atur, pratinjau, dan bagikan file Anda dengan beberapa akun pengguna. Dikemas dari image kontainer resmi Cloudreve (GPL-3.0, edisi komunitas gratis; lisensi Pro tidak termasuk), satu kontainer dengan database SQLite tertanam adalah instalasi lengkap tanpa database eksternal; file, database, dan konfigurasi disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Unduhan pertama besar (sekitar 570 MB). Tidak ada akun atau kata sandi default yang dikemas: akun pertama yang mendaftar menjadi administrator, jadi daftarlah segera setelah instalasi, sebelum orang lain. Menggunakan HTTP biasa, kredensial dan file berjalan tanpa enkripsi; gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Port peer pengunduh jarak jauh aria2 bawaan tidak diterbitkan, jadi konektivitas peer-nya terbatas."
+
+[ar-sa]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve هو نظام إدارة ملفات وسحابة خاصة مستضاف ذاتيًا لجهاز TerraMaster NAS الخاص بك: حمّل ملفاتك ونظّمها وعاينها وشاركها عبر حسابات مستخدمين متعددة. مُعبأ من صورة حاوية Cloudreve الرسمية (GPL-3.0، إصدار المجتمع المجاني؛ لا يتضمن ترخيص Pro)، حاوية واحدة مع قاعدة بيانات SQLite مدمجة هي تثبيت كامل دون حاجة إلى قاعدة بيانات خارجية؛ تُحفظ الملفات وقاعدة البيانات والإعدادات في مجلد بيانات TOS، فانسخه احتياطيًا مع بقية بيانات NAS. التنزيل الأول كبير (حوالي 570 ميغابايت). لا يتضمن أي حساب أو كلمة مرور افتراضية: أول حساب يُسجَّل يصبح المسؤول، لذا سجّل فورًا بعد التثبيت قبل أي شخص آخر. يستخدم HTTP عاديًا، فتنتقل بيانات الاعتماد والملفات دون تشفير؛ استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه للإنترنت أبدًا. منفذ النظير لأداة التنزيل عن بُعد aria2 المدمجة غير منشور، لذا اتصال النظير محدود."
+
+[he-il]
+name = "Cloudreve"
+auth = "__PUBLISHER__"
+descript = "Cloudreve היא מערכת ניהול קבצים וענן פרטי באירוח עצמי עבור ה-NAS של TerraMaster: העלו, ארגנו, צפו בתצוגה מקדימה ושתפו את הקבצים שלכם עם חשבונות משתמש מרובים. ארוזה מתמונת המכולה הרשמית של Cloudreve (GPL-3.0, מהדורת קהילה חינמית; רישיון Pro אינו כלול), מכולה אחת עם מסד נתונים SQLite מוטמע היא התקנה מלאה ללא מסד נתונים חיצוני; הקבצים, מסד הנתונים וההגדרות נשמרים בתיקיית הנתונים של TOS, גבה אותה עם שאר נתוני ה-NAS. ההורדה הראשונה גדולה (כ-570 MB). לא כלול חשבון או סיסמת ברירת מחדל: החשבון הראשון שנרשם הופך למנהל, לכן הירשמו מיד לאחר ההתקנה, לפני כל אחד אחר. היא משתמשת ב-HTTP רגיל, פרטי ההתחברות והקבצים עוברים ללא הצפנה; השתמשו בה רק ברשת LAN מהימנה ולעולם אל תחשפו אותה לאינטרנט. פורט ה-peer של מוריד ה-aria2 המרוחק המובנה אינו מפורסם, ולכן קישוריות ה-peer שלו מוגבלת."
