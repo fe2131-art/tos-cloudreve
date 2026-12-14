@@ -16,17 +16,19 @@ services:
     # ffmpeg and other preview tools.
     image: cloudreve/cloudreve:4.19.1
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     hostname: cloudreve
     restart: unless-stopped
+    # Everything lives under /cloudreve/data, the
+    # image's own declared VOLUME: the embedded
+    # SQLite database, the generated conf.ini
+    # (including its random session secret) and, by
+    # default, the uploaded files. Mounting the TOS
+    # data folder there keeps all of it in that
+    # single folder; back it up with the rest of
+    # the NAS data.
     volumes:
-      # Everything lives under /cloudreve/data, the
-      # image's own declared VOLUME: the embedded
-      # SQLite database, the generated conf.ini
-      # (including its random session secret) and, by
-      # default, the uploaded files. Mounting the TOS
-      # data folder there keeps all of it in that
-      # single folder; back it up with the rest of
-      # the NAS data.
       - /Volume1/DockerAppData/__APP_ID__/data:/cloudreve/data
     # Web interface (Cloudreve listens on port 5212
     # inside the container). The image also exposes
@@ -39,7 +41,7 @@ services:
       - "18142:5212"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: override — the image runs as root as
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as root as
     # upstream ships it (no User in the image config).
     # No command: override — the image's own
     # entrypoint starts the bundled aria2 helper and
